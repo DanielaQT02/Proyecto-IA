@@ -14,7 +14,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 
     <style>
-        /* --- Fondo de Gradiente Animado --- */
+        
         @keyframes gradient-animation {
             0% { background-position: 0% 50%; }
             50% { background-position: 100% 50%; }
@@ -24,24 +24,23 @@
         body {
             font-family: 'Roboto', sans-serif;
             color: #ffffff;
-            /* El fondo de gradiente colorido */
+            
             background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
             background-size: 400% 400%;
             animation: gradient-animation 15s ease infinite;
-            
-            /* --- El nuevo Layout de 2 Columnas --- */
+          
             display: flex;
-            flex-wrap: wrap; /* Permite que se apilen en pantallas pequeñas */
+            flex-wrap: wrap; 
             justify-content: center;
             align-items: center;
             min-height: 100vh;
             margin: 0;
             padding: 20px;
-            gap: 30px; /* Espacio entre el video y los controles */
+            gap: 30px; 
             box-sizing: border-box;
         }
         
-        /* --- Estilo "Glassmorphism" (Efecto Vidrio) --- */
+        
         .glass-panel {
             background: rgba(255, 255, 255, 0.15);
             backdrop-filter: blur(12px) saturate(180%);
@@ -53,9 +52,9 @@
             text-align: center;
         }
 
-        /* --- Columna 1: Video y Estado --- */
+       
         .video-container {
-            width: 640px; /* Ancho fijo para el video */
+            width: 640px; 
         }
         
         #etiqueta {
@@ -81,12 +80,12 @@
         #webcam { transform: scaleX(-1); }
         #output_canvas { position: absolute; left: 0; top: 0; transform: scaleX(-1); }
 
-        /* --- Columna 2: Controles --- */
+        
         .controls-container {
             width: 300px;
             display: flex;
             flex-direction: column;
-            gap: 15px; /* Espacio entre secciones de control */
+            gap: 15px; 
         }
         
         .control-section {
@@ -105,7 +104,7 @@
         }
         .button-grid {
             display: flex;
-            flex-direction: column; /* Apila el select y el botón */
+            flex-direction: column; 
             gap: 12px;
         }
         
@@ -115,7 +114,7 @@
             font-style: italic;
         }
 
-        /* --- Estilo de Botones y Select (Glass) --- */
+        
         button, select {
             font-family: 'Roboto', sans-serif;
             font-size: 1em;
@@ -142,13 +141,13 @@
         select {
             appearance: none;
             padding: 12px 15px;
-            /* Flecha SVG para el select (color blanco) */
+            
             background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
             background-repeat: no-repeat;
             background-position: right 1rem center;
             background-size: 1em;
             padding-right: 3rem;
-            color-scheme: light; /* Evita que el dropdown sea oscuro por defecto */
+            color-scheme: light; 
         }
         
         #grabar-btn {
@@ -173,30 +172,30 @@
             border-color: #6c757d;
         }
         
-        /* --- Responsividad para móviles --- */
+       
         @media (max-width: 1000px) {
             body {
-                flex-direction: column; /* Apila las columnas */
+                flex-direction: column;
                 gap: 20px;
             }
             .video-container {
                 width: 100%;
-                max-width: 640px; /* Mantiene el ancho del video */
+                max-width: 640px; 
             }
             #container {
-                width: 100%; /* Ocupa el 100% del contenedor */
-                height: auto; /* Mantiene la proporción */
-                aspect-ratio: 640 / 480; /* Proporción 4:3 */
+                width: 100%; 
+                height: auto;
+                aspect-ratio: 640 / 480; 
             }
             .controls-container {
                 width: 100%;
-                max-width: 640px; /* Mismo ancho que el video */
+                max-width: 640px; 
             }
             .button-grid {
-                flex-direction: row; /* Pone el select y el botón uno al lado del otro */
+                flex-direction: row; 
             }
             select {
-                flex-grow: 1; /* El select ocupa más espacio */
+                flex-grow: 1; 
             }
         }
 
